@@ -22,7 +22,7 @@ LD4L cache | `"/authorities/fetch/linked_data/getty_aat_ld4l_cache?uri=http%3A%2
 ### GeoNames
 source | URL pattern
 -------|-----------
-direct | `"authorities/fetch/linked_data/geonames_direct?uri=https%3A%2F%2Fsws%2Egeonames%2Eorg%2F#{:id}%2F"`
+direct | Use [Geomash API](https://github.com/boston-library/bpldc_authority_api/wiki/Geomash-API) OR `"authorities/fetch/linked_data/geonames_direct?uri=https%3A%2F%2Fsws%2Egeonames%2Eorg%2F#{:id}%2F"`
 LD4L cache | `"/authorities/fetch/linked_data/geonames_ld4l_cache?uri=http%3A%2F%2Fsws%2Egeonames%2Eorg%2F#{:id}%2F"`
 
 ### ISO639-2
@@ -79,7 +79,7 @@ direct | n/a (these are pre-populated in BPLDC apps using the [BPLDC Nomenclatur
 ### TGN
 source | URL pattern
 -------|-----------
-direct | use [Geomash TGN API]
+direct | use [Geomash API](https://github.com/boston-library/bpldc_authority_api/wiki/Geomash-API)
 LD4L cache | `"/authorities/fetch/linked_data/getty_tgn_ld4l_cache?uri=http%3A%2F%2Fvocab%2Egetty%2Eedu%2Ftgn%2F#{:id}"`
 
 ### ULAN
