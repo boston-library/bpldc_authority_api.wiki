@@ -28,7 +28,7 @@ LD4L cache | `"/authorities/fetch/linked_data/geonames_ld4l_cache?uri=http%3A%2F
 ### ISO639-2
 source | URL pattern
 -------|-----------
-direct | n/a (these are pre-populated in BPLDC apps using the [BPLDC Nomenclature API])
+direct | n/a (these are pre-populated in BPLDC apps using the [BPLDC Nomenclature API](https://github.com/boston-library/bpldc_authority_api/wiki/Nomenclature-controlled-values))
 
 ### LCGFT
 source | URL pattern
@@ -69,12 +69,12 @@ LD4L cache | `"/authorities/fetch/linked_data/locnames_ld4l_cache?uri=http%3A%2F
 ### Relators
 source | URL pattern
 -------|-----------
-direct | n/a (these are pre-populated in BPLDC apps using the [BPLDC Nomenclature API])
+direct | n/a (these are pre-populated in BPLDC apps using the [BPLDC Nomenclature API](https://github.com/boston-library/bpldc_authority_api/wiki/Nomenclature-controlled-values))
 
 ### ResourceTypes
 source | URL pattern
 -------|-----------
-direct | n/a (these are pre-populated in BPLDC apps using the [BPLDC Nomenclature API])
+direct | n/a (these are pre-populated in BPLDC apps using the [BPLDC Nomenclature API](https://github.com/boston-library/bpldc_authority_api/wiki/Nomenclature-controlled-values))
 
 ### TGN
 source | URL pattern
