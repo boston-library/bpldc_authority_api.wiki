@@ -1,6 +1,7 @@
 This app provides a central endpoint to search most vocabularies used by BPLDC for matching terms based on a supplied keyword string. In some cases, these can either be retrieved from the [LD4L-Labs cache](http://services.ld4l.org/ld4l_services/index.jsp) or directly from the vocabulary host itself.
 
 (_Further testing needed on which source is faster._)
+
 (_Further testing needed on search behavior for LC direct vs. LD4L cache, in terms of passing partial keyword searches._)
 
 For AAT, GeoNames, TGN, and the LD4L cache of LoC authorities, the data returned looks like:
