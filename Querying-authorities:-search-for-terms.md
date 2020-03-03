@@ -35,52 +35,52 @@ For LoC direct authorities, the data returned looks like:
 ### AAT
 source | URL pattern
 -------|-----------
-LD4L cache | `"/authorities/search/linked_data/getty_aat_ld4l_cache?maxRecords=5&q=#{:search_string}"`
+LD4L cache | `"/qa/search/linked_data/getty_aat_ld4l_cache?maxRecords=5&q=#{:search_string}"`
 
 ### GeoNames
 source | URL pattern
 -------|-----------
-direct | `"/authorities/search/linked_data/geonames_direct?maxRecords=5&q=#{:search_string}"`
-LD4L cache | `"/authorities/search/linked_data/geonames_ld4l_cache?maxRecords=5&context=true&q=#{:search_string}"`
+direct | `"/qa/search/linked_data/geonames_direct?maxRecords=5&q=#{:search_string}"`
+LD4L cache | `"/qa/search/linked_data/geonames_ld4l_cache?maxRecords=5&context=true&q=#{:search_string}"`
 
 ### ISO639-2
 (Searching may not be needed, as these values are pre-populated in BPLDC apps using the [BPLDC Nomenclature API](https://github.com/boston-library/bpldc_authority_api/wiki/Nomenclature-controlled-values))
 
 source | URL pattern
 -------|-----------
-direct | `/authorities/search/loc/iso639-2?q=#{:search_string}`
+direct | `/qa/search/loc/iso639-2?q=#{:search_string}`
 
 ### LCGFT
 source | URL pattern
 -------|-----------
-direct | `/authorities/search/loc/genreForms?q=#{:search_string}`
-LD4L cache | `"/authorities/search/linked_data/locgenres_ld4l_cache?maxRecords=5&context=true&q=#{:search_string}"`
+direct | `/qa/search/loc/genreForms?q=#{:search_string}`
+LD4L cache | `"/qa/search/linked_data/locgenres_ld4l_cache?maxRecords=5&context=true&q=#{:search_string}"`
 
 ### LCSH
 
 source | URL pattern
 -------|-----------
-direct | `/authorities/search/loc/subjects?q=#{:search_string}`
-LD4L cache | `"/authorities/search/linked_data/locsubjects_ld4l_cache?maxRecords=5&context=true&q=#{:search_string}"`
+direct | `/qa/search/loc/subjects?q=#{:search_string}`
+LD4L cache | `"/qa/search/linked_data/locsubjects_ld4l_cache?maxRecords=5&context=true&q=#{:search_string}"`
 
 ### LCTGM
 source | URL pattern
 -------|-----------
-direct | `/authorities/search/loc/graphicMaterials?q=#{:search_string}`
+direct | `/qa/search/loc/graphicMaterials?q=#{:search_string}`
 
 
 ### NAF
 source | URL pattern
 -------|-----------
-direct | `/authorities/search/loc/names?q=#{:search_string}`
-LD4L cache | `"/authorities/search/linked_data/locnames_ld4l_cache?maxRecords=5&context=true&q=#{:search_string}"`
+direct | `/qa/search/loc/names?q=#{:search_string}`
+LD4L cache | `"/qa/search/linked_data/locnames_ld4l_cache?maxRecords=5&context=true&q=#{:search_string}"`
 
 ### Relators
 (Searching may not be needed, as these values are pre-populated in BPLDC apps using the [BPLDC Nomenclature API](https://github.com/boston-library/bpldc_authority_api/wiki/Nomenclature-controlled-values))
 
 source | URL pattern
 -------|-----------
-direct | `/authorities/search/loc/relators?q=#{:search_string}`
+direct | `/qa/search/loc/relators?q=#{:search_string}`
 
 ### ResourceTypes
 (Searching may not be needed, as these values are pre-populated in BPLDC apps using the [BPLDC Nomenclature API](https://github.com/boston-library/bpldc_authority_api/wiki/Nomenclature-controlled-values))
@@ -92,9 +92,9 @@ direct | n/a
 ### TGN
 source | URL pattern
 -------|-----------
-LD4L cache | `"/authorities/search/linked_data/getty_tgn_ld4l_cache?maxRecords=5&context=true&q=#{:search_string}"`
+LD4L cache | `"/qa/search/linked_data/getty_tgn_ld4l_cache?maxRecords=5&context=true&q=#{:search_string}"`
 
 ### ULAN
 source | URL pattern
 -------|-----------
-LD4L cache | `"/authorities/search/linked_data/getty_ulan_ld4l_cache?maxRecords=5&q=#{:search_string}"`
+LD4L cache | `"/qa/search/linked_data/getty_ulan_ld4l_cache?maxRecords=5&q=#{:search_string}"`
