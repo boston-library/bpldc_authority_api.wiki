@@ -22,7 +22,7 @@ LD4L cache | `"/qa/fetch/linked_data/getty_aat_ld4l_cache?uri=http%3A%2F%2Fvocab
 ### GeoNames
 source | URL pattern
 -------|-----------
-direct | Use [Geomash API](https://github.com/boston-library/bpldc_authority_api/wiki/Geomash-API) OR `qa/show/geonames/:id`
+direct | Use [Geomash API](https://github.com/boston-library/bpldc_authority_api/wiki/Geomash-API) OR `qa/fetch/linked_data/geonames_direct?uri=https%3A%2F%2Fsws%2Egeonames%2Eorg%2F#{:id}%2F` (may also use `qa/show/geonames/:id`, though the data structure returned does not example above)
 LD4L cache | `"/qa/fetch/linked_data/geonames_ld4l_cache?uri=http%3A%2F%2Fsws%2Egeonames%2Eorg%2F#{:id}%2F"`
 
 ### ISO639-2
