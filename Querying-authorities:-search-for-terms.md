@@ -41,7 +41,7 @@ LD4L cache | `"/qa/search/linked_data/getty_aat_ld4l_cache?maxRecords=5&q=#{:sea
 ### GeoNames
 source | URL pattern
 -------|-----------
-direct | `"/qa/search/linked_data/geonames_direct?maxRecords=5&q=#{:search_string}"`
+direct | `"/qa/search/geonames?q=#{:search_string}"`
 LD4L cache | `"/qa/search/linked_data/geonames_ld4l_cache?maxRecords=5&context=true&q=#{:search_string}"`
 
 ### ISO639-2
