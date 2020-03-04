@@ -22,7 +22,7 @@ LD4L cache | `"/qa/fetch/linked_data/getty_aat_ld4l_cache?uri=http%3A%2F%2Fvocab
 ### GeoNames
 source | URL pattern
 -------|-----------
-direct | Use [Geomash API](https://github.com/boston-library/bpldc_authority_api/wiki/Geomash-API) OR `"qa/fetch/linked_data/geonames_direct?uri=https%3A%2F%2Fsws%2Egeonames%2Eorg%2F#{:id}%2F"`
+direct | Use [Geomash API](https://github.com/boston-library/bpldc_authority_api/wiki/Geomash-API) OR `qa/show/geonames/:id`
 LD4L cache | `"/qa/fetch/linked_data/geonames_ld4l_cache?uri=http%3A%2F%2Fsws%2Egeonames%2Eorg%2F#{:id}%2F"`
 
 ### ISO639-2
@@ -33,14 +33,14 @@ direct | n/a (these are pre-populated in BPLDC apps using the [BPLDC Nomenclatur
 ### LCGFT
 source | URL pattern
 -------|-----------
-direct | `/authorities/show/linked_data/loc/genre/:id`
+direct | `/qa/show/linked_data/loc/genre/:id`
 LD4L cache | `"/qa/fetch/linked_data/locgenres_ld4l_cache?uri=http%3A%2F%2Fid%2Eloc%2Egov%2Fauthorities%2FgenreForms%2F#{:id}"`
 
 ### LCSH
 
 source | URL pattern
 -------|-----------
-direct | `/authorities/show/linked_data/loc/subjects/:id`
+direct | `/qa/show/linked_data/loc/subjects/:id`
 LD4L cache | `"/qa/fetch/linked_data/locsubjects_ld4l_cache?uri=http%3A%2F%2Fid%2Eloc%2Egov%2Fauthorities%2Fsubjects%2F#{:id}"`
 
 ### LCTGM
