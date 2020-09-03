@@ -51,7 +51,7 @@ path | returns
 }
 ```
 
-`/geomash/parse?term=Washington,+DC&parse_term=true`
+`/geomash/parse?term=Washington,+DC`
 ```json
 {
   "original_term":"Washington, DC",
