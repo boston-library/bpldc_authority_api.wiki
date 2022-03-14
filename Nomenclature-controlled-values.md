@@ -9,6 +9,7 @@ path | returns
 `/bpldc/roles` | All supported values for `Curator::ControlledTerms::Role`; from [MARC Relators Scheme](http://id.loc.gov/vocabulary/relators).
 `/bpldc/languages` | All supported values for `Curator::ControlledTerms::Language`; drawn from [ISO639-2 Languages](http://id.loc.gov/vocabulary/iso639-2).
 `/bpldc/licenses` | All supported values for `Curator::ControlledTerms::License`; mix of local and [Creative Commons](https://creativecommons.org/licenses/).
+`/bpldc/rights_statements` | All supported values for `Curator::ControlledTerms::RightsStatement`; from [rightsstatements.org](https://rightsstatements.org/).
 
 
 **Example of data returned:** (except `/bpldc/licenses`)
