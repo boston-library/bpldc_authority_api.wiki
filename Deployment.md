@@ -8,7 +8,7 @@
 
 
 # Steps:
-## On target machine:
+## On target machine - where project being deployed to:
  *  create a new user that is only for deployment, copying in the ssh key ( `ssh-keygen -m PEM` from cap server)
 ```
 sudo adduser --disabled-password deployer
