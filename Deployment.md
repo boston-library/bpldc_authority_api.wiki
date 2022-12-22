@@ -103,3 +103,8 @@ RAISL_ENV=staging cap staging deploy --trace
 ExecStart=/home/deployer/.rvm/bin/rvm 3.0.5 do /home/deployer/bpldc_authority_api/current/bin/puma -C /home/deployer/bpldc_authority_api/current/config/puma.rb
 ....
 ```
+
+# Reference:
+* 
+* https://trac.bpl.org/Repository/ticket/1643
+* https://trac.bpl.org/Repository/ticket/1690
