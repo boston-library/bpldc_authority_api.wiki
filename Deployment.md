@@ -44,7 +44,7 @@ source ~/.rvm/bin/rvm
 bundle install
 RAISL_ENV=staging cap staging install --trace
 ```
-  * run a simple task to create a `shared` directory on target.
+  * run deploy task to generate a `shared` directory on target.
 ```
 RAISL_ENV=staging cap staging deploy --trace
 ```
