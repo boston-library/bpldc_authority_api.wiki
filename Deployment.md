@@ -41,6 +41,10 @@ source ~/.rvm/bin/rvm
 ```
 * install dependencies
 ```
+EXPECTED_RUBY=`cat .ruby-version`
+rvm reinstall "$EXPECTED_RUBY" -C --with-jemalloc
+rvm use "$EXPECTED_RUBY"
+gem install bundler:2.3.26
 bundle install
 RAISL_ENV=staging cap staging install --trace
 ```
