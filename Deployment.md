@@ -8,7 +8,6 @@
 
 
 # Steps:
-(The commands needed to run the deployment)
 ## On target machine:
  *  create a new user that is only for deployment, copying in the ssh key ( `ssh-keygen -m PEM` from cap server)
 ```
@@ -30,7 +29,7 @@ source ~/.rvm/bin/rvm
 ```
 
 
-## On local machine.
+## On Capistrano server.
 
  * add gems to Gemfile
 ```
@@ -42,10 +41,13 @@ source ~/.rvm/bin/rvm
 ```
 * install dependencies
 ```
-  bundle install
-  RAISL_ENV=staging cap staging install --trace
+bundle install
+RAISL_ENV=staging cap staging install --trace
 ```
   * run a simple task to create a `shared` directory on target.
+```
+RAISL_ENV=staging cap staging deploy --trace
+```
 
 
 ## On target machine:
@@ -57,9 +59,10 @@ source ~/.rvm/bin/rvm
   ```
 
 
-## On local machine:
+## On Capistrano server:
 
 * Create customized tasks, store it at `<project>/lib/tasks/`, Capistrano can load them.
+> Here keep it simple, those tasks are stored in `config/deploy.rb`
 ```
   ## config/deploy.rb
   desc 'Install new ruby if ruby-version is required'
@@ -69,4 +72,34 @@ source ~/.rvm/bin/rvm
       execute("#{fetch(:rvm_installed)} use #{fetch(:rvm_ruby_version)}")
     end
   end
+```
+
+
+* And these scripts are configuring with 'before' or 'after', that indicates which task should run first, which one comes next.
+```
+	## config/deploy.rb.
+	## When we assign `before` or `after` to task, Capistrano knows which task should run before/after some other task. 
+	## For following example, when Capistrano meet the "bundle:install" task, it knows that there is "boston_library:gem_update" must be run `immediate` before it. So it runs "boston_libary:gem_update" first, then run `bundler:install` 
+   	before :'bundler:install', :'boston_library:gem_update'
+	after :'deploy:cleanup', :'boston_library:restart_bpldc_puma'
+```
+
+* For multiple servers, SSH connections are configured in each different server, 
+```
+ server fetch(:server_ip).to_s, {
+  :user => fetch(:user).to_s,
+  :role => %w(app db web),
+  :ssh_options => {
+    :keys => fetch(:ssh_key).to_s
+  }
+ }
+``` 
+
+## On target machine:
+* Although `puma` is installed with "bundle install", its wrapper needs to be running as following:
+```
+## /etc/systemd/system/bpldc_puma.service
+....
+ExecStart=/home/deployer/.rvm/bin/rvm 3.0.5 do /home/deployer/bpldc_authority_api/current/bin/puma -C /home/deployer/bpldc_authority_api/current/config/puma.rb
+....
 ```
