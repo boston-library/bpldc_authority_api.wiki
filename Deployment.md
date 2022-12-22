@@ -29,7 +29,7 @@ source ~/.rvm/bin/rvm
 ```
 
 
-## On Capistrano server.
+## On Capistrano server - where cap commands sent from.
 
  * add gems to Gemfile
 ```
@@ -48,9 +48,9 @@ gem install bundler:2.3.26
 bundle install
 RAISL_ENV=staging cap staging install --trace
 ```
-  * run deploy task to generate a `shared` directory on target.
+  * run a deploy task to generate a `shared` directory on target.
 ```
-RAISL_ENV=staging cap staging deploy --trace
+RAISL_ENV=staging cap staging deploy:check --trace
 ```
 
 
@@ -108,7 +108,7 @@ ExecStart=/home/deployer/.rvm/bin/rvm 3.0.5 do /home/deployer/bpldc_authority_ap
 ....
 ```
 
-# Reference:
-* 
+# References:
+ 
 * https://trac.bpl.org/Repository/ticket/1643
 * https://trac.bpl.org/Repository/ticket/1690
