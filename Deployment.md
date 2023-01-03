@@ -46,6 +46,10 @@ rvm reinstall "$EXPECTED_RUBY" -C --with-jemalloc
 rvm use "$EXPECTED_RUBY"
 gem install bundler:2.3.26
 bundle install
+cap install
+```
+* Update deployment file: `Capfile`, `config/deploy.rb`, `config/deploy/staging.rb`
+```
 RAISL_ENV=staging cap staging install --trace
 ```
   * run a deploy task to generate a `shared` directory on target.
