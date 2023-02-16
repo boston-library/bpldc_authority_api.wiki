@@ -7,10 +7,10 @@ This project has been integrated with Jenkins for deployment. A couple of creden
 * Branch that code is grabbed from.
 
 ***
-`Capistrano` shares a couple of files between different releases. These files MUST be pre-presented at .<project>/shared/ directory on targeting server.
+`Capistrano` shares a couple of files between different releases. These files MUST be pre-presented at .<project>/shared/ directory on target server.
 * database.yml, database connections
 * staging.key, decrypt ssh connection parameters to `staging` server 
-* production.key, decrypt ssh connection parameters to `production` server
+
 
 
 All deployment commands are already stored in a Jenkins job, like `ark_manager_deploy_dc3001_capistrano`, etc. Jenkins starts the deployment with providing parameters to `Build with Parameters`.
