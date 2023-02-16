@@ -25,7 +25,13 @@ Capistrano regular deployment (ROLLBACK='NO') includes:
 * restart customized system services
 * restart nginx.service
 
-Most commands are from Capistrano gem. We can write our own tasks though. To make it simple, these tasks are in ./config/deploy.rb. 
+Most commands are from Capistrano gem. For example:
+* `cap staging deploy --trace`
+* `RAILS_ENV=production cap production deploy --dry-run`
+* `cap staging deploy:rollback`
+* `cap staging deploy:rollback ROLLBACK_RELEASE='20230215173309' --trace`
+
+We can write our own tasks though. They will be put at <project>/lib/tasks/ directory. To make it simple, our tasks are in ./config/deploy.rb. 
 
 ---
 Here is a sample of parameters provided to Jenkins:
