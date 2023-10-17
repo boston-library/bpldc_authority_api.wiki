@@ -2,7 +2,7 @@ The app provides a central endpoint for most vocabularies used by BPLDC to retri
 
 (_Further testing needed on which source is faster._)
 
-In all cases (except `LCTGM`, see below), this will return:
+In all cases (except `LCTGM` and Getty "direct" queries see below), this will return something like:
 ```json
 {
   "uri":"http://id.loc.gov/authorities/names/n2011184651",
@@ -16,7 +16,7 @@ In all cases (except `LCTGM`, see below), this will return:
 ### AAT
 source | URL pattern
 -------|-----------
-direct | n/a
+direct | `/qa/show/getty/aat/:id`
 LD4L cache | `"/qa/fetch/linked_data/getty_aat_ld4l_cache?uri=http%3A%2F%2Fvocab%2Egetty%2Eedu%2Faat%2F#{:id}"`
 
 ### GeoNames
@@ -85,5 +85,5 @@ LD4L cache | `"/qa/fetch/linked_data/getty_tgn_ld4l_cache?uri=http%3A%2F%2Fvocab
 ### ULAN
 source | URL pattern
 -------|-----------
-direct | n/a
+direct | `/qa/show/getty/ulan/:id`
 LD4L cache | `"/qa/fetch/linked_data/getty_ulan_ld4l_cache?uri=http%3A%2F%2Fvocab%2Egetty%2Eedu%2Fulan%2F#{:id}"`
