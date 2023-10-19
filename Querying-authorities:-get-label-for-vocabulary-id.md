@@ -60,6 +60,12 @@ Example of data returned:
 ]
 ```
 
+### Homosaurus
+source | URL pattern
+-------|-----------
+direct | `/qa/show/linked_data/homosaurus_direct/:id`
+LD4L cache | n/a
+
 ### NAF
 source | URL pattern
 -------|-----------
